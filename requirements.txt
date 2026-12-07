@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+langgraph>=0.2.50
+langchain-core>=0.3.20
+langchain-openai>=0.2.10
+chromadb>=0.5.20
+pydantic>=2.9.0
+tenacity>=9.0.0

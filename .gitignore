@@ -1,0 +1,16 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本地配置
+.env
+.env.*
+!.env.example
+
+# 应用启动时生成的向量索引
+/data/vector_store.json
+
+# macOS
+.DS_Store
